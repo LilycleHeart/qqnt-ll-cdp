@@ -44,5 +44,9 @@ QQNT 把 CDP 封了：外部 `--remote-debugging-port` 不监听，`webContents.
 ```bash
 node <snowlora-plugins>/tools/pack-plugin.mjs . --repo LilycleHeart/qqnt-ll-cdp
 gh release create "v<版本>" --repo LilycleHeart/qqnt-ll-cdp --latest=false dist/ll-cdp-<版本>.zip
-```n
+```
 然后把 `dist/*.index-entry.json` 的内容提 PR 到 SnowLuma/snowlora-plugins 的 `plugins.json`。规范见该仓库的 `docs/`。
+
+## 致谢
+
+本插件基于加载器 [SnowLora](https://github.com/SnowLuma/SnowLora) 由 MliKiowa（手瓜一十雪）开发，SnowLuma 维护，MIT 许可。
