@@ -1,0 +1,7 @@
+# 本地备份与产物
+*.original.js
+*.bak
+*.log
+out/
+dist/
+*.zip

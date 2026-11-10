@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "ll-cdp",
+  "name": "调试桥",
+  "author": "LilycleHeart",
+  "description": "给开发者用的本地调试接口，默认关闭",
+  "version": "1.0.0+snowlora.1",
+  "minSnowLora": "0.3.0",
+  "rules": [
+    { "name": "ll-cdp", "title_contains": "QQ", "script": "main.js", "enabled": false }
+  ]
+}
